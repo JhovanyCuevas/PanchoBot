@@ -50,3 +50,35 @@ def registrar_pedido():
     )
 
     return True
+
+def registrar_pedido_web(datos):
+
+    campos_requeridos = [
+        "nombre",
+        "producto",
+        "cantidad",
+        "fecha",
+        "sucursal"
+    ]
+
+    for campo in campos_requeridos:
+        if not datos.get(campo):
+            return {
+                "exito": False,
+                "mensaje": f"Falta proporcionar el dato: {campo}"
+            }
+
+    pedido = {
+        "nombre": datos["nombre"],
+        "producto": datos["producto"],
+        "cantidad": datos["cantidad"],
+        "fecha": datos["fecha"],
+        "sucursal": datos["sucursal"],
+        "telefono": datos.get("telefono", "")
+    }
+
+    return {
+        "exito": True,
+        "mensaje": "Solicitud de pedido recibida. La panadería deberá confirmar el precio y la disponibilidad.",
+        "pedido": pedido
+    }

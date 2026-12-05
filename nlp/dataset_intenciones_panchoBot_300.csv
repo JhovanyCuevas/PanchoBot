@@ -1,0 +1,301 @@
+﻿texto,intencion
+A qué hora comienzan a hornear,horarios
+Quisiera saber cómo se utiliza el servicio,ayuda
+Cuántas sucursales tienen,sucursales
+"Qué onda, buenas tardes",saludo
+Necesito ordenar pan para recoger en Conchita,registrar_pedido
+Quiero hacer un encargo en la sucursal Victoria,registrar_pedido
+Desde qué hora puedo hacer un pedido,horarios
+Qué rellenos ofrecen para los pasteles,pasteles
+"Hola, buen día",saludo
+Quiero saber dónde tienen establecimientos,sucursales
+Voy a realizar un pedido para San Juditas,registrar_pedido
+Me interesa saber qué venden,consultar_productos
+Deseo hacer un pedido para recoger,registrar_pedido
+Me puede decir qué panes manejan,consultar_productos
+A qué hora cierran la panadería,horarios
+Necesito reservar producto,registrar_pedido
+"Ya no necesito nada más, gracias",despedida
+Me gustaría ordenar pan para mañana,registrar_pedido
+Realizan pedidos grandes de pan dulce,mayoreo
+Quisiera saber dónde están,sucursales
+Quisiera consultar sus precios,consultar_precios
+Quiero un pastel para una reunión familiar,pasteles
+Me explicas qué información puedes darme,ayuda
+Qué consultas puedo realizar aquí,ayuda
+Pueden hacer un pastel con decoración especial,pasteles
+Además de pan dulce qué venden,consultar_productos
+Nos vemos después,despedida
+Nos estamos viendo,despedida
+Me puede dar la dirección de sus panaderías,sucursales
+Quiero dejar solicitado mi pedido,registrar_pedido
+"Hola, vengo a preguntar algo",saludo
+Tienen más de una tienda,sucursales
+Qué puedo comprar en la panadería,consultar_productos
+"Hola, estoy interesado en sus productos",saludo
+Me toma un pedido de pan dulce,registrar_pedido
+Cómo puedo solicitar un pastel por encargo,pasteles
+"Buenas, ¿me pueden ayudar?",saludo
+Preparan pasteles por encargo,pasteles
+Quisiera ver su menú de productos,consultar_productos
+Me informa cuánto cuesta el pan dulce,consultar_precios
+Qué tamaños de pastel manejan,pasteles
+Cuánto sale una docena de bolillos,consultar_precios
+Hasta la próxima,despedida
+Cuánto cuesta el bolillo,consultar_precios
+A cómo dan las conchas,consultar_precios
+Me da los precios de sus productos,consultar_precios
+Me gustaría encargar producto para mañana temprano,registrar_pedido
+Puedo hacer un pedido por este medio,registrar_pedido
+Venden pasteles completos,pasteles
+Me registra un pedido para el sábado,registrar_pedido
+A qué hora abren,horarios
+Qué productos ofrecen por mayoreo,mayoreo
+Cómo hago para encargar mis productos,registrar_pedido
+Cuál es el precio por pieza,consultar_precios
+Eso es todo por el momento,despedida
+Gracias por su atención,despedida
+Qué sabores de pastel tienen,pasteles
+Hacen pasteles personalizados,pasteles
+Cuál es el horario de San Juditas,horarios
+"Buen día, ¿cómo puedo hacer un pedido?",saludo
+Quisiera solicitar algunas piezas,registrar_pedido
+Cuál es su oferta de panadería,consultar_productos
+"Buen día, quisiera hacer una consulta",saludo
+Qué horario tiene la sucursal Victoria,horarios
+Me puede indicar sus puntos de venta,sucursales
+Qué tipos de pan venden,consultar_productos
+"Hola, ¿me podrían orientar?",saludo
+Cómo consulto las sucursales,ayuda
+Qué variedad tienen disponible,consultar_productos
+Me informa sus horarios,horarios
+Puedo pedir un pastel personalizado para mañana,pasteles
+Dan precio especial por volumen,mayoreo
+Quiero comprar y pasar después por él,registrar_pedido
+A qué hora cierra Conchita,horarios
+Venden por caja o por paquete,mayoreo
+"Gracias, hasta mañana",despedida
+Cuánto vale el pan que venden,consultar_precios
+Cuál es el precio de una pieza de pan dulce,consultar_precios
+En cuánto venden el bolillo,consultar_precios
+Por ahora es todo,despedida
+Cuál es la dirección de Conchita,sucursales
+Dónde queda San Juditas,sucursales
+"Buen día, una pregunta",saludo
+Tienen venta para negocios,mayoreo
+Cuánto cuesta el pan de temporada,consultar_precios
+Qué precio tiene un pastel personalizado,pasteles
+Hacen pasteles para aniversarios,pasteles
+Cuánto cuestan sus panes,consultar_precios
+"Hola, ¿cómo están?",saludo
+Saludos,saludo
+Atienden los sábados,horarios
+Quiero cotizar un pastel de tres leches,pasteles
+Me puede pasar su lista de precios,consultar_precios
+Voy a pedir cinco bolillos y tres conchas,registrar_pedido
+Qué productos ofrecen,consultar_productos
+"Buenas tardes, ¿me atienden?",saludo
+Necesito la dirección de una de sus sucursales,sucursales
+Puedo solicitar una cotización de mayoreo,mayoreo
+Que tenga buen día,despedida
+Cuánto cuesta una pieza de pan,consultar_precios
+Necesito apartar pan para la tarde,registrar_pedido
+Cuál es el costo del feite,consultar_precios
+Qué panes tienen disponibles,consultar_productos
+Abren los domingos,horarios
+Me ayudas a consultar el catálogo,ayuda
+Cómo dejo mi pedido registrado,registrar_pedido
+Tienen tarifas para comercios,mayoreo
+"Qué tal, buen día",saludo
+Cuál es su horario de atención,horarios
+Necesito un pastel para el sábado,pasteles
+Hacen entregas de pedidos de mayoreo,mayoreo
+Puedes mostrarme las opciones disponibles,ayuda
+Cuánto cuestan los productos de la panadería,consultar_precios
+No entiendo cómo hacer un pedido,ayuda
+Qué opciones tengo en este menú,ayuda
+Manejan pasteles de distintos tamaños,pasteles
+Necesito pan en volumen para un evento,mayoreo
+"Con eso tengo, gracias",despedida
+En qué horario puedo recoger mi pedido,horarios
+Me indica cuándo está abierta la sucursal,horarios
+Tienen alguna lista de productos,consultar_productos
+Dónde está ubicada su panadería,sucursales
+Trabajan los días festivos,horarios
+En qué dirección está la sucursal principal,sucursales
+Me pueden cotizar un pedido grande,mayoreo
+Me puedes indicar cómo continuar,ayuda
+Qué clase de pan preparan,consultar_productos
+Me interesa comprar pan para revender,mayoreo
+Puedo ir por pan en la noche,horarios
+"Listo, muchas gracias",despedida
+Busco proveedor de pan para mi negocio,mayoreo
+Puedo elegir el sabor y la decoración,pasteles
+Dónde puedo recoger mi pedido,sucursales
+Me gustaría ordenar un pastel especial,pasteles
+"Eso sería todo, gracias",despedida
+Hasta luego,despedida
+Cómo llego a Conchita,sucursales
+Dónde están sus locales,sucursales
+En qué lugar está Conchita,sucursales
+Buenas tardes,saludo
+Con cuánto tiempo se solicita un pastel,pasteles
+Cómo puedo ser cliente mayorista,mayoreo
+Me da referencias para llegar a San Juditas,sucursales
+Venden pan al mayoreo,mayoreo
+Quiero hacer un pedido,registrar_pedido
+Qué comandos puedo utilizar,ayuda
+Cómo funciona su venta al mayoreo,mayoreo
+Tienen una lista con los costos,consultar_precios
+"Qué tal, ¿me pueden atender?",saludo
+Cuánto cuesta una pieza de feite,consultar_precios
+Cuál es la forma correcta de solicitar información,ayuda
+Quisiera saber cómo encargar un pastel,pasteles
+Quisiera encargar pan para una reunión,registrar_pedido
+En qué colonias tienen tiendas,sucursales
+"Buen día, hasta luego",despedida
+Cómo puedo usar el chatbot,ayuda
+Me ayudas a levantar un pedido,registrar_pedido
+Qué precio tiene una concha,consultar_precios
+Tienen servicio durante todo el día,horarios
+Me comparte cuánto cuesta cada producto,consultar_precios
+Quiero apartar diez bolillos,registrar_pedido
+Dónde puedo comprar sus productos,sucursales
+Muy buen día,saludo
+Venden bolillos,consultar_productos
+"Hola, quisiera hacerles una pregunta",saludo
+Quisiera comprar pan diariamente para mi negocio,mayoreo
+"Perfecto, gracias",despedida
+"Estoy perdido, qué puedo preguntar",ayuda
+Tienen una lista de sucursales,sucursales
+Qué productos hornean diariamente,consultar_productos
+Realizan pasteles para eventos,pasteles
+Cuál es el horario de la panadería los domingos,horarios
+Ayúdame con una consulta,ayuda
+Qué hay para comprar hoy,consultar_productos
+Me pueden informar sus tarifas,consultar_precios
+Me puedes orientar,ayuda
+Manejan pedidos para restaurantes,mayoreo
+"Hola, ¿me podrían apoyar?",saludo
+Gracias por responder,despedida
+Venden pan para cafeterías,mayoreo
+Cuál es su horario entre semana,horarios
+Hola,saludo
+Me puedes explicar cómo levantar un pedido,ayuda
+"Gracias, eso es todo",despedida
+Hacen pasteles con fotografía,pasteles
+Me orientas para encontrar un producto,ayuda
+Cuál es el procedimiento para comprar,ayuda
+Cómo encuentro su tienda Victoria,sucursales
+Puedo solicitar un diseño especial,pasteles
+Tienen feite,consultar_productos
+Cuál es el precio del pan dulce,consultar_precios
+Dónde están ubicadas sus sucursales,sucursales
+Me puede ayudar con mi compra,registrar_pedido
+Hasta qué hora dan servicio,horarios
+Cómo funciona este chat,ayuda
+"Hola, panadería",saludo
+Adiós y gracias,despedida
+Qué tipo de preguntas puedo hacerte,ayuda
+"Buenas tardes, tengo una consulta sobre el pan",saludo
+Me gustaría pedir pan para el viernes,registrar_pedido
+Qué tal,saludo
+Manejan precio de distribuidor,mayoreo
+Me comparte su catálogo de productos,consultar_productos
+Qué horario manejan los fines de semana,horarios
+Dónde se encuentra la panadería San Juditas,sucursales
+En qué horario puedo visitarlos,horarios
+Que estén bien,despedida
+Cuál es la cantidad mínima para mayoreo,mayoreo
+A cómo tienen el feite,consultar_precios
+Puedo comprar cien bolillos,mayoreo
+Puedo hacer un pedido grande de pan,mayoreo
+"Muchas gracias, buen día",despedida
+"Hola, ¿hay alguien?",saludo
+A cómo está el pan hoy,consultar_precios
+Cómo puedo obtener información de la panadería,ayuda
+Cuánto vale cada pieza,consultar_precios
+Qué productos tienen en mostrador,consultar_productos
+Me despido,despedida
+Tienen una sucursal cerca de mí,sucursales
+Manejan pan de temporada,consultar_productos
+Quiero comprar bolillos en grandes cantidades,mayoreo
+Muchas gracias por la información,despedida
+Quiero solicitar veinte piezas de feite,registrar_pedido
+Cuál es la ubicación de la sucursal Victoria,sucursales
+"Buenas, quisiera saber algo",saludo
+No sé qué escribir,ayuda
+Necesito información sobre sus pasteles,pasteles
+Me dice el costo de sus productos,consultar_precios
+A qué hora dejan de atender,horarios
+Cómo puedo realizar un pedido,registrar_pedido
+Quiero conocer su variedad de panes,consultar_productos
+Necesito ayuda,ayuda
+"Sale, hasta luego",despedida
+Tengo problemas para hacer mi pedido,ayuda
+Me puede decir si abren mañana,horarios
+"Hola, quisiera información",saludo
+Qué opciones de pan tienen,consultar_productos
+Puedo encargar un pastel de chocolate,pasteles
+Necesito instrucciones para continuar,ayuda
+Me gustaría recoger mi pedido mañana,registrar_pedido
+Nos vemos,despedida
+Abren los días festivos,horarios
+Me pasa la ubicación de Victoria,sucursales
+Tienen diferentes tipos de bolillo,consultar_productos
+Puedo dejar encargado mi pan,registrar_pedido
+Hay precio especial para pedidos grandes,mayoreo
+Qué días descansan,horarios
+Quiero ordenar varias piezas,registrar_pedido
+Necesito asistencia con el pedido,ayuda
+Buenas noches,saludo
+Qué opciones tienen para un pastel de cumpleaños,pasteles
+Quisiera conocer sus productos,consultar_productos
+Quiero información para comprar al por mayor,mayoreo
+Buenos días,saludo
+Qué precio manejan para compras grandes,mayoreo
+Me interesa encargar un pastel,pasteles
+Tienen variedad de pan tradicional,consultar_productos
+Qué precio manejan para el bolillo,consultar_precios
+Puedo pasar después de las seis,horarios
+Qué variedades de pan dulce manejan,consultar_productos
+Quiero pedir un pastel para cumpleaños,pasteles
+Manejan pan blanco y pan dulce,consultar_productos
+Qué puedes hacer,ayuda
+"Buenas, tengo una duda",saludo
+En cuánto sale comprar cinco piezas,consultar_precios
+Me indica dónde están sus puntos de venta,sucursales
+Que tengan buena tarde,despedida
+Hay descuento si compro muchas piezas,mayoreo
+Gracias por ayudarme,despedida
+No sé cómo consultar los precios,ayuda
+Qué panes elaboran,consultar_productos
+Qué puedo encontrar en sus sucursales,consultar_productos
+Cuál es la dirección de la tienda,sucursales
+Están abiertos por la tarde,horarios
+Muchas gracias por el apoyo,despedida
+Hasta qué hora puedo comprar pan,horarios
+Me comparte la ubicación de sus tres sucursales,sucursales
+Qué tipo de piezas puedo pedir,consultar_productos
+Venden conchas y cuernitos,consultar_productos
+Quiero pedir una docena de bolillos,registrar_pedido
+Cómo inicio una solicitud,ayuda
+"Buenas noches, una consulta",saludo
+Cuál es su sucursal más cercana,sucursales
+Hasta pronto,despedida
+Abren temprano,horarios
+Dime cómo puedes ayudarme,ayuda
+Me interesa conocer sus condiciones de mayoreo,mayoreo
+Necesito surtir una tienda con pan,mayoreo
+Me comparte sus direcciones,sucursales
+Con cuántos días de anticipación debo pedir un pastel,pasteles
+Necesito saber el precio del bolillo,consultar_precios
+Necesito hacer un encargo,registrar_pedido
+Cuál es el mínimo para comprar por mayoreo,mayoreo
+Hasta otra ocasión,despedida
+"Hola, necesito información de la panadería",saludo
+A qué hora empiezan a vender,horarios
+Cuánto tengo que pagar por diez bolillos,consultar_precios
+Hacen pasteles sobre pedido,pasteles
+Adiós,despedida
+Preparan pasteles para fiestas infantiles,pasteles

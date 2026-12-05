@@ -30,12 +30,18 @@ sucursales = [
     "Conchita"
 ]
 
-
 def mostrar_productos():
-    print("\nProductos disponibles:")
+    lineas = ["Productos disponibles:"]
 
-    for nombre in productos:
-        print(f"- {nombre.capitalize()}")
+    for nombre, datos in productos.items():
+        if datos["precio"] is not None:
+            detalle = f"${datos['precio']:.2f} por {datos['tipo']}"
+        else:
+            detalle = "Precio por confirmar (pedido especial)"
+
+        lineas.append(f"- {nombre.capitalize()}: {detalle}")
+
+    return "\n".join(lineas)
 
 
 def consultar_precio(nombre):
