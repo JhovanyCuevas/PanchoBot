@@ -6,8 +6,10 @@ from datetime import date
 import requests
 import streamlit as st
 
-API_URL = os.getenv("PANCHOBOT_API_URL", "http://127.0.0.1:5000").rstrip("/")
-st.set_page_config(page_title="PanchoBot", page_icon="🥖", layout="centered")
+API_URL = (
+    os.getenv("PANCHOBOT_API_URL")
+    or st.secrets.get("PANCHOBOT_API_URL", "http://127.0.0.1:5000")
+).rstrip("/")
 
 if "mensajes" not in st.session_state:
     st.session_state.mensajes = []
